@@ -10,11 +10,13 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            etSætFarver(colors: [.blue, .green, .yellow, .orange])
+            etSætFarver(colors: [.blue, .red, .brown, .orange])
+            etSætFarver(colors: [.blue, .green, .cyan, .orange])
+            etSætFarver(colors: [.gray, .green, .yellow, .orange])
+            etSætFarver(colors: [.blue, .green, .yellow, .purple])
         }
+        .foregroundColor(.blue)
         .padding()
     }
 }
